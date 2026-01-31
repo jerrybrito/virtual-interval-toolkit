@@ -1,0 +1,2 @@
+# Requires: anti-inertia
+# (Not available on PyPI)
